@@ -29,7 +29,11 @@ try {
   await web.getByRole('tab', { name: 'Money' }).click(); await web.getByRole('button', { name: 'Add', exact: true }).first().click(); await wait(1);
   await web.locator('.sheet input[type=number]').fill('1200'); await web.locator('.sheet input').nth(1).fill('Cab to Barshaini'); await web.getByRole('button', { name: 'Add spend' }).click(); await wait(1.5);
   ok('spend added', /Cab to Barshaini/.test(await web.innerText('body'))); shot('07-spend');
-  sh('shell input keyevent KEYCODE_BACK'); await wait(1.5); ok('back button returns home', /Needs you/.test(await web.innerText('body')));
+  // The first Back may only close the keyboard.
+  for (let i = 0; i < 3 && !/Needs you/.test(await web.innerText('body')); i++) { sh('shell input keyevent KEYCODE_BACK'); await wait(1.5); }
+  ok('back button returns home', /Needs you/.test(await web.innerText('body')));
+  await web.evaluate(() => document.querySelector('.screen.root').scrollTo(0, 1500)); await wait(3); shot('07b-home-rows');
+  await web.evaluate(() => document.querySelector('.screen.root').scrollTo(0, 0)); await wait(0.5);
   await web.getByRole('button', { name: 'Create' }).click(); await wait(1); await web.getByText('Ask Tripr', { exact: true }).last().click(); await wait(1);
   for (let i = 0; i < 5; i++) { await web.getByRole('button', { name: 'Next' }).click(); await wait(0.6); } await click('Make my draft'); await wait(1); shot('08-draft');
   ok('ask draft made', /Your draft/.test(await web.innerText('body'))); await click('Save as draft trip'); await wait(1.5);
