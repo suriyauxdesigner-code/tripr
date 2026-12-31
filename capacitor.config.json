@@ -1,0 +1,17 @@
+{
+  "appId": "com.suriya.tripr",
+  "appName": "Tripr",
+  "webDir": "dist",
+  "backgroundColor": "#FFFFFF",
+  "android": {
+    "webContentsDebuggingEnabled": false,
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "LIGHT",
+      "backgroundColor": "#ffffff"
+    }
+  }
+}
