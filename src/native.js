@@ -31,7 +31,10 @@ export async function locate() {
       let p = await Geolocation.checkPermissions();
       if (p.location !== 'granted' && p.coarseLocation !== 'granted') p = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] });
       if (p.location !== 'granted' && p.coarseLocation !== 'granted') throw { code: 'denied' };
-      const pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 });
+      // Wi-Fi/mobile location first (fast); if the phone has none, fall back to GPS.
+      let pos;
+      try { pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: false, timeout: 8000, maximumAge: 600000 }); }
+      catch (e) { if (/disabled|location services/i.test(e?.message || '')) throw e; pos = await Geolocation.getCurrentPosition({ enableHighAccuracy: true, timeout: 20000, maximumAge: 600000 }); }
       return { lat: pos.coords.latitude, lon: pos.coords.longitude };
     } catch (e) {
       if (e?.code === 'denied') throw e;
