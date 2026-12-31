@@ -59,8 +59,11 @@ jobs:
       - name: Build APK
         run: |
           npx cap add android && node scripts/android.mjs && npx cap sync android
-          (cd android && ./gradlew assembleRelease --no-daemon -q)
-          cp android/app/build/outputs/apk/release/app-release.apk tripr.apk
+          # A test copy that the phone test can look inside, then the real app.
+          sed -i 's/"webContentsDebuggingEnabled": *false/"webContentsDebuggingEnabled": true/' android/app/src/main/assets/capacitor.config.json
+          (cd android && ./gradlew assembleRelease --no-daemon -q) && cp android/app/build/outputs/apk/release/app-release.apk tripr-test.apk
+          sed -i 's/"webContentsDebuggingEnabled": *true/"webContentsDebuggingEnabled": false/' android/app/src/main/assets/capacitor.config.json
+          (cd android && ./gradlew assembleRelease --no-daemon -q) && cp android/app/build/outputs/apk/release/app-release.apk tripr.apk
           $ANDROID_HOME/build-tools/35.0.0/apksigner verify --print-certs tripr.apk | head -3; ls -l tripr.apk
       - name: Let the emulator use the processor
         run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
@@ -71,7 +74,7 @@ jobs:
           target: google_apis
           arch: x86_64
           profile: pixel_6
-          script: bash test/phone.sh
+          script: npm i --no-save --no-audit --no-fund playwright-core@1.56.1 && node test/phone.mjs
       - name: Keep the test pictures
         if: always()
         run: |
