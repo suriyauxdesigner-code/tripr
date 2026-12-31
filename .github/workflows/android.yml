@@ -1,0 +1,82 @@
+name: Android app
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md']
+permissions:
+  contents: write
+concurrency: android
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BUILD: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack uploaded source
+        run: |
+          # Code uploaded through the browser arrives as one file; turn it into the real folders.
+          if [ -f tripr-source.txz ]; then
+            tar -xJf tripr-source.txz && tar -tJf tripr-source.txz | wc -l
+            git rm -q tripr-source.txz
+            git add -A
+            git -c user.name=tripr-bot -c user.email=actions@github.com commit -qm "Unpack uploaded source"
+            git push -q
+          fi
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - name: Install
+        run: npm install --no-audit --no-fund
+      - name: Place photos
+        run: |
+          # Free-licensed photos from Wikimedia Commons, downloaded once and kept in the repo.
+          if [ ! -f src/assets/credits.json ] || [ "$(node -e "console.log(Object.keys(require('./src/assets/credits.json')).length)")" -lt 40 ]; then
+            npm run photos || true
+            git add src/assets/places src/assets/credits.json || true
+            git -c user.name=tripr-bot -c user.email=actions@github.com commit -qm "Place photos from Wikimedia Commons" && git push -q || true
+          fi
+          ls src/assets/places | wc -l
+      - name: Build web app
+        run: npm run build
+      - name: Signing key
+        run: |
+          # Made once and kept in a draft release that only people who can edit this repository see.
+          mkdir -p "$RUNNER_TEMP/key" && cd "$RUNNER_TEMP/key"
+          if ! gh release download signing-key -R "$GITHUB_REPOSITORY" -D . ; then
+            if gh release list -R "$GITHUB_REPOSITORY" | grep -q signing-key; then echo "The key exists but could not be read"; exit 1; fi
+            openssl rand -hex 24 > pass.txt
+            keytool -genkeypair -keystore tripr.p12 -storetype PKCS12 -storepass "$(cat pass.txt)" -alias tripr -keyalg RSA -keysize 3072 -validity 20000 -dname "CN=Tripr"
+            gh release create signing-key tripr.p12 pass.txt -R "$GITHUB_REPOSITORY" --draft --title signing-key --notes "Signs the Android app. Do not publish or delete: without it, updates can't install over the old app."
+          fi
+          echo "::add-mask::$(cat pass.txt)"
+          echo "KEYSTORE=$PWD/tripr.p12" >> "$GITHUB_ENV"
+          echo "KEYPASS=$(cat pass.txt)" >> "$GITHUB_ENV"
+      - name: Build APK
+        run: |
+          npx cap add android && node scripts/android.mjs && npx cap sync android
+          (cd android && ./gradlew assembleRelease --no-daemon -q)
+          cp android/app/build/outputs/apk/release/app-release.apk tripr.apk
+          $ANDROID_HOME/build-tools/35.0.0/apksigner verify --print-certs tripr.apk | head -3; ls -l tripr.apk
+      - name: Let the emulator use the processor
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Try it on a phone
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          script: bash test/phone.sh
+      - name: Keep the test pictures
+        if: always()
+        run: |
+          mkdir -p shots && cd shots && git init -q -b android-test && git add -A
+          git -c user.name=tripr-bot -c user.email=actions@github.com commit -qm "Android test $BUILD" --allow-empty
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" android-test
+      - name: Publish
+        run: gh release create "v2.$BUILD" tripr.apk --title "Tripr for Android 2.$BUILD" --notes "Open this page on your Android phone, tap tripr.apk, then Install. If Android asks, allow installing from this source." --latest
