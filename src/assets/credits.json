@@ -1,1 +1,410 @@
-{}
+{
+ "leh": {
+  "author": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:ISS054-E-7809_-_View_of_Earth_(cropped).jpg",
+  "article": "Pangong Tso"
+ },
+ "spiti": {
+  "author": "Pranav perspective",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1000_Year_loop.jpg",
+  "article": "Key Monastery"
+ },
+ "manali": {
+  "author": "Harvinder Chandigarh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Solang_Valley_,Manali,_Himachal_Pardes,_India.JPG",
+  "article": "Solang Valley"
+ },
+ "kasol": {
+  "author": "BenSalo",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kasol_mountain_view.jpg",
+  "article": "Kasol"
+ },
+ "tirthan": {
+  "author": "Suresh Karia",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Himalayn_National_Park_01.jpg",
+  "article": "Great Himalayan National Park"
+ },
+ "shimla": {
+  "author": "Virusism",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_5.jpg",
+  "article": "The Ridge, Shimla"
+ },
+ "dharamshala": {
+  "author": "Ashish Gupta from Noida, India",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Triund_(22356802630).jpg",
+  "article": "Triund"
+ },
+ "rishikesh": {
+  "author": "KaustubhNayyar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg",
+  "article": "Lakshman Jhula"
+ },
+ "nainital": {
+  "author": "Incorelabs",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Boat_and_The_Lake.jpg",
+  "article": "Nainital Lake"
+ },
+ "chopta": {
+  "author": "Varun Shiv Kapur",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg",
+  "article": "Tungnath"
+ },
+ "auli": {
+  "author": "Vaibhav 369",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg",
+  "article": "Auli, India"
+ },
+ "corbett": {
+  "author": "Soumyajit Nandy",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg",
+  "article": "Jim Corbett National Park"
+ },
+ "srinagar": {
+  "author": "Suhail Skindar Sofi",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg",
+  "article": "Dal Lake"
+ },
+ "gulmarg": {
+  "author": "Anurag Kumar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ancient_Temple,_Gulmarg.jpg",
+  "article": "Gulmarg"
+ },
+ "amritsar": {
+  "author": "Shagil Kannur",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Golden_Temple_of_Amrithsar_7.jpg",
+  "article": "Golden Temple"
+ },
+ "delhi": {
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun,_Delhi.jpg",
+  "article": "Humayun's tomb"
+ },
+ "agra": {
+  "author": "Yann; edited by Jim Carter",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+  "article": "Taj Mahal"
+ },
+ "varanasi": {
+  "author": "Ken Wieland",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ahilya_Ghat_by_the_Ganges,_Varanasi.jpg",
+  "article": "Ghats in Varanasi"
+ },
+ "jaipur": {
+  "author": "Jakub Hałun",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20191219_Fort_Amber,_Amer,_Jaipur_0955_9481.jpg",
+  "article": "Amber Fort"
+ },
+ "udaipur": {
+  "author": "Uri Sittan Tripo",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Udaipur_Lake_India.JPG",
+  "article": "Lake Pichola"
+ },
+ "jaisalmer": {
+  "author": "Gérard Janot",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg",
+  "article": "Jaisalmer Fort"
+ },
+ "jodhpur": {
+  "author": "Sanhitasinha",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg",
+  "article": "Mehrangarh"
+ },
+ "mountabu": {
+  "author": "CorrectKnowledge",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nakki_Lake_during_daytime.JPG",
+  "article": "Nakki Lake"
+ },
+ "ranthambore": {
+  "author": "THerrington",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ranthambore_National_Park.JPG",
+  "article": "Ranthambore National Park"
+ },
+ "northgoa": {
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anjuna_Beach,_Goa,_India,_Legendary_Curlies_beach_shack.jpg",
+  "article": "Anjuna"
+ },
+ "southgoa": {
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg",
+  "article": "Palolem Beach"
+ },
+ "lonavala": {
+  "author": "Cppfront",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiger_Valley_Bridge_view_3.jpg",
+  "article": "Lonavala"
+ },
+ "mahabaleshwar": {
+  "author": "Amitban77",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MAHABALESWAR_LANDSCAPE.jpg",
+  "article": "Mahabaleshwar"
+ },
+ "ajanta": {
+  "author": "No machine-readable author provided. Soman assumed (based on copyright claims).",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg",
+  "article": "Ajanta Caves"
+ },
+ "mumbai": {
+  "author": "A.Savin",
+  "license": "FAL",
+  "source": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg",
+  "article": "Marine Drive, Mumbai"
+ },
+ "coorg": {
+  "author": "Santhoshkumar Sugumar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Abbey_Falls_New.jpg",
+  "article": "Abbey Falls"
+ },
+ "chikmagalur": {
+  "author": "Prof. Mohamed Shareef from Mysore",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chikmagalur,_India._(7793316622).jpg",
+  "article": "Chikmagalur"
+ },
+ "hampi": {
+  "author": "iMahesh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wide_angle_of_Galigopuram_of_Virupaksha_Temple,_Hampi_(04)_(cropped).jpg",
+  "article": "Hampi"
+ },
+ "mysuru": {
+  "author": "Muhammad Mahdi Karim",
+  "license": "GFDL 1.2",
+  "source": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Morning.jpg",
+  "article": "Mysore Palace"
+ },
+ "munnar": {
+  "author": "Kondephy",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg",
+  "article": "Munnar"
+ },
+ "alleppey": {
+  "author": "Augustus Binu : flickr",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:House_Boat_DSW.jpg",
+  "article": "Kerala backwaters"
+ },
+ "varkala": {
+  "author": "Kondephy",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Varkala_beach_from_above.jpg",
+  "article": "Varkala Beach"
+ },
+ "wayanad": {
+  "author": "Aneesh Jose",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chembra.jpg",
+  "article": "Chembra Peak"
+ },
+ "ooty": {
+  "author": "A.M.Hurrell (photo)No machine-readable author provided. AHEMSLTD~commonswiki assumed (based on copyright claims).",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:NMR_train_at_Ketti_05-02-26_75.jpeg",
+  "article": "Nilgiri Mountain Railway"
+ },
+ "kodaikanal": {
+  "author": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kodaikanal_lake.jpg",
+  "article": "Kodaikanal Lake"
+ },
+ "pondicherry": {
+  "author": "Karthik Easvur",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pondicherry-Rock_beach_aerial_view.jpg",
+  "article": "Promenade Beach"
+ },
+ "hyderabad": {
+  "author": "DidierTais",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Charminar_Hyderabad_1.jpg",
+  "article": "Charminar"
+ },
+ "havelock": {
+  "author": "Harvinder Chandigarh",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Radha_Nagar_beach,_Havelock_Island,_Andamn,_India-_Sun_set_view.jpg",
+  "article": "Radhanagar Beach"
+ },
+ "darjeeling": {
+  "author": "Arne Hückelheim 2010-09-21 12:41:53 This is a cropped in which the glare has been lessened",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:DarjeelingTrainFruitshop_(2).jpg",
+  "article": "Darjeeling"
+ },
+ "kolkata": {
+  "author": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+  "article": "Victoria Memorial, Kolkata"
+ },
+ "sundarbans": {
+  "author": "Soumyajit Nandy",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sundarban_Tiger.jpg",
+  "article": "Sundarbans National Park"
+ },
+ "puri": {
+  "author": "Subham9423",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Konarka_Temple.jpg",
+  "article": "Konark Sun Temple"
+ },
+ "gangtok": {
+  "author": "Indrajit Das",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tsongmo_Lake_or_Changu_Lake_-_East_Sikkim.jpg",
+  "article": "Lake Tsomgo"
+ },
+ "shillong": {
+  "author": "Arshiya Urveeja Bose",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Living_root_bridges,_Nongriat_village,_Meghalaya2.jpg",
+  "article": "Living root bridge"
+ },
+ "kaziranga": {
+  "author": "Diganta Talukdar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Beauty_of_Kaziranga_National_Park.jpg",
+  "article": "Kaziranga National Park"
+ },
+ "tawang": {
+  "author": "Rumelade",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:TawangMonastery.jpg",
+  "article": "Tawang Monastery"
+ },
+ "ziro": {
+  "author": "Arunachal2007",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_cross_section_of_luch_green_valley_of_Ziro.jpg",
+  "article": "Ziro"
+ },
+ "khajuraho": {
+  "author": "PLBechly",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:1_Khajuraho.jpg",
+  "article": "Khajuraho Group of Monuments"
+ },
+ "pachmarhi": {
+  "author": "Abhayashok",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pachmarhi_valley_Madhya_Pradesh_INDIA.jpg",
+  "article": "Pachmarhi"
+ },
+ "kanha": {
+  "author": "Davidvraju",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiger_Kanha_National_Park.jpg",
+  "article": "Kanha Tiger Reserve"
+ },
+ "phuket": {
+  "author": "Luxure",
+  "license": "CC BY 3.0 au",
+  "source": "https://commons.wikimedia.org/wiki/File:KohPhiPhi.JPG",
+  "article": "Phi Phi Islands"
+ },
+ "bali": {
+  "author": "Jorge Franganillo",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ubud_(49818456887).jpg",
+  "article": "Ubud"
+ },
+ "vietnam": {
+  "author": "Taewangkorea",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
+  "article": "Hạ Long Bay"
+ },
+ "srilanka": {
+  "author": "Wrobell",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg",
+  "article": "Sigiriya"
+ },
+ "nepal": {
+  "author": "Jmhullot",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Phewa_lake,_Pokhara.jpg",
+  "article": "Phewa Lake"
+ },
+ "bhutan": {
+  "author": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+  "article": "Paro Taktsang"
+ },
+ "dubai": {
+  "author": "imran shahabuddin",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg",
+  "article": "Burj Khalifa"
+ },
+ "singapore": {
+  "author": "Shiny Things.",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Supertree_Grove,_Gardens_by_the_Bay,_Singapore_-_20120712-02.jpg",
+  "article": "Gardens by the Bay"
+ },
+ "japan": {
+  "author": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
+  "article": "Fushimi Inari-taisha"
+ },
+ "georgia": {
+  "author": "Alexey Komarov",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg",
+  "article": "Tbilisi"
+ },
+ "almaty": {
+  "author": "Vikas Tanwar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Big_Almaty_Lake_in_the_Trans-Ili_Alatau_Mountains,_Kazakhstan.jpg",
+  "article": "Big Almaty Lake"
+ },
+ "swiss": {
+  "author": "Rectilinium",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Goldswil-Viadukt_Panorama_mit_Interlaken_im_Hintergrund_2.jpg",
+  "article": "Interlaken"
+ },
+ "turkey": {
+  "author": "Arian Zwegers from Brussels, Belgium",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cappadocia_balloon_trip,_Ortahisar_Castle_(11893715185).jpg",
+  "article": "Cappadocia"
+ }
+}
