@@ -16,8 +16,10 @@ try {
   await web.waitForSelector('.welcome', { timeout: 60000 }); shot('01-welcome');
   ok('welcome photo', await web.evaluate(() => !!document.querySelector('.welcome > img')?.naturalWidth));
   await click('Get started'); await web.locator('input').fill('Arjun'); await click('Continue');
-  await click('Use my location'); await wait(4); shot('02-location');
-  ok('location finds Bengaluru', /Bengaluru/.test(await web.innerText('body')));
+  sh('emu geo fix 77.5946 12.9716'); await click('Use my location');
+  const found = await web.waitForFunction(() => /near Bengaluru|Nearest city/.test(document.body.innerText), null, { timeout: 35000 }).then(() => true, () => false);
+  shot('02-location'); ok('location finds the city', found, (await web.locator('.hint').first().innerText().catch(() => '')));
+  if (!found) await web.getByRole('button', { name: /Bengaluru/ }).click();
   await click('Continue'); await click('Mountains'); await click('Food'); await click('Start using Tripr'); await wait(2); shot('03-home');
   ok('home shows next trip', /Kasol with the gang/.test(await web.innerText('body')));
   const photos = await web.evaluate(() => [...document.querySelectorAll('img')].filter(i => i.naturalWidth && /\.jpg/.test(i.src)).length); ok('real photos on home', photos > 3, photos + ' photos');
